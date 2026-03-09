@@ -1,0 +1,245 @@
+body{
+margin:0;
+font-family:Segoe UI;
+background:#f4efe5;
+padding-top:100px;
+}
+
+/* HEADER */
+
+.header{
+position:fixed;
+top:0;
+width:100%;
+height:100px;
+background:#6b4b16;
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:0 40px;
+z-index:1000;
+}
+
+.logo{
+display:flex;
+align-items:center;
+color:white;
+}
+
+.logo img{
+width:60px;
+height:60px;
+border-radius:50%;
+margin-right:10px;
+}
+
+.menu{
+position:absolute;
+left:50%;
+transform:translateX(-50%);
+}
+
+.menu a{
+color:white;
+text-decoration:none;
+margin:0 20px;
+font-size:18px;
+}
+
+
+
+
+.rightmenu a{
+    display:flex;
+color:white;
+text-decoration:none;
+font-size:18px;
+font-weight:400;
+transition:0.3s;
+margin-right:60px;
+}
+
+.rightmenu a:hover{
+color:#c56638;
+}
+
+
+/* HERO */
+
+.hero{
+position:relative;
+margin-top: 10px;
+}
+
+.hero img{
+width:100%;
+height:500px;
+object-fit:cover;
+opacity:0.7;
+}
+
+.searchbox{
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+}
+
+.searchbox input{
+padding:10px;
+width:260px;
+border:none;
+border-radius:4px;
+}
+
+.searchbox button{
+padding:10px 20px;
+background:#c56638;
+color:white;
+border:none;
+margin-left:5px;
+border-radius:4px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.searchbox button:hover{
+background:#a84f26;
+}
+
+
+/* CATEGORIES */
+
+.categories{
+padding:40px;
+margin-top:-20px;   /* thoda upar aa jayega */
+}
+
+.catbuttons{
+margin-top:15px;
+display:flex;
+flex-wrap:wrap;      /* next line me chale jayenge */
+gap:15px;            /* equal gap */
+justify-content:center;  /* center alignment */
+}
+
+.catbuttons button{
+padding:10px 20px;
+border-radius:25px;
+border:1px solid #aaa;
+background:white;
+cursor:pointer;
+transition:0.3s;
+}
+
+.catbuttons button:hover{
+background:#6b4b16;
+color:white;
+}
+
+/* PRODUCTS */
+
+.products{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:35px;
+padding:40px;
+background:#e7efe9a3;
+justify-items:center;
+}
+
+/* PRODUCT CARD */
+
+.product-card{
+background:white;
+width:260px;
+padding:15px;
+border-radius:12px;
+text-align:center;
+box-shadow:0 4px 10px rgba(0,0,0,0.12);
+transition:0.3s;
+}
+
+.product-card:hover{
+transform:translateY(-6px);
+}
+
+.product-card img{
+width:100%;
+height:240px;
+object-fit:contain;
+background:white;
+border-radius:10px;
+margin-bottom:10px;
+}
+
+.product-card h3{
+margin-bottom:8px;
+}
+
+.product-card p{
+font-size:14px;
+margin-bottom:8px;
+}
+
+.product-card span{
+font-weight:bold;
+display:block;
+margin-bottom:10px;
+}
+
+/* BUTTONS */
+
+.product-card button{
+background:#244467;
+color:white;
+border:none;
+padding:8px 14px;
+border-radius:5px;
+cursor:pointer;
+margin:4px;
+}
+
+.product-card button:hover{
+background:#c6642f;
+}
+
+/* FOOTER */
+
+.footer{
+background:#2f4767;
+color:white;
+display:flex;
+justify-content:space-around;
+padding:40px;
+}
+
+.footerbox h4{
+margin-bottom:10px;
+}
+
+.footerbox p{
+font-size:14px;
+margin:4px 0;
+}
+
+
+/* COPYRIGHT */
+
+.copyright{
+background:#7a5319;
+color:white;
+text-align:center;
+padding:12px;
+}
+
+
+/* HELP BAR */
+
+.helpbar{
+background:#c56638;
+color:white;
+text-align:center;
+padding:10px;
+}
+

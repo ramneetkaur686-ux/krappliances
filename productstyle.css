@@ -1,0 +1,287 @@
+body{
+margin:0;
+font-family:Segoe UI;
+background:#f4efe5;
+padding-top:100px;
+}
+
+/* HEADER */
+
+.header{
+position:fixed;
+top:0;
+width:100%;
+height:100px;
+background:#6b4b16;
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:0 40px;
+z-index:1000;
+}
+
+.logo{
+display:flex;
+align-items:center;
+color:white;
+}
+
+.logo img{
+width:60px;
+height:60px;
+border-radius:50%;
+margin-right:10px;
+}
+
+.menu{
+position:absolute;
+left:50%;
+transform:translateX(-50%);
+}
+
+.menu a{
+color:white;
+text-decoration:none;
+margin:0 20px;
+font-size:18px;
+}
+
+
+/* WELCOME BAR */
+
+.welcomebar{
+background:#c6642f;
+color:white;
+font-size:18px;
+font-weight:600;
+padding:8px 0;
+text-align:center;
+margin-top:10px;
+margin-bottom:10px;
+}
+
+.welcomebar marquee{
+letter-spacing:1px;
+}
+
+
+.rightmenu a{
+    display:flex;
+color:white;
+text-decoration:none;
+font-size:18px;
+font-weight:400;
+transition:0.3s;
+margin-right:60px;
+}
+
+.rightmenu a:hover{
+color:#c56638;
+}
+
+
+/* HERO */
+
+.hero{
+position:relative;
+}
+
+.hero img{
+width:100%;
+height:450px;
+object-fit:cover;
+opacity:0.7;
+}
+
+.searchbox{
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+}
+
+.searchbox input{
+padding:10px;
+width:260px;
+border:none;
+border-radius:4px;
+}
+
+.searchbox button{
+padding:10px 20px;
+background:#c56638;
+color:white;
+border:none;
+margin-left:5px;
+border-radius:4px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.searchbox button:hover{
+background:#a84f26;
+}
+
+
+/* CATEGORIES */
+
+.categories{
+padding:40px;
+margin-top:-20px;   /* thoda upar aa jayega */
+}
+
+.catbuttons{
+margin-top:15px;
+display:flex;
+flex-wrap:wrap;      /* next line me chale jayenge */
+gap:15px;            /* equal gap */
+justify-content:center;  /* center alignment */
+}
+
+.catbuttons button{
+padding:10px 20px;
+border-radius:25px;
+border:1px solid #aaa;
+background:white;
+cursor:pointer;
+transition:0.3s;
+}
+
+.catbuttons button:hover{
+background:#6b4b16;
+color:white;
+}
+
+
+/* PRODUCTS */
+
+/* PRODUCTS */
+
+/* PRODUCTS */
+
+.products{
+padding:30px 60px;   /* upar neeche space kam */
+}
+
+.productgrid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:35px;            /* cards ke beech gap */
+margin-top:25px;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:12px;
+text-align:center;
+box-shadow:0 4px 12px rgba(0,0,0,0.1);
+height:360px;
+display:flex;
+flex-direction:column;
+justify-content:space-between;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-6px);
+box-shadow:0 8px 18px rgba(0,0,0,0.15);
+}
+
+.card img{
+width:100%;
+height:190px;
+object-fit:contain;
+border-radius:10px;
+background:#f5f5f5;
+}
+/* CARD HOVER */
+
+.card:hover{
+transform:translateY(-8px);
+box-shadow:0 10px 20px rgba(0,0,0,0.2);
+}
+
+
+
+.card p{
+font-size:14px;
+color:#555;
+margin:8px 0;
+}
+
+.card h4{
+margin:10px 0;
+}
+
+
+/* BUTTONS */
+
+.btns{
+display:flex;
+justify-content:center;
+gap:10px;
+}
+
+.btns button{
+padding:8px 14px;
+border:none;
+background:#2f4767;
+color:white;
+border-radius:5px;
+cursor:pointer;
+font-size:13px;
+transition:0.3s;
+}
+
+/* BUTTON HOVER */
+
+.btns button:hover{
+background:#a84f26;
+transform:scale(1.05);
+}
+
+
+/* FOOTER */
+
+.footer{
+background:#2f4767;
+color:white;
+display:flex;
+justify-content:space-around;
+padding:40px;
+}
+
+.footerbox h4{
+margin-bottom:10px;
+}
+
+.footerbox p{
+font-size:14px;
+margin:4px 0;
+}
+
+
+/* COPYRIGHT */
+
+.copyright{
+background:#7a5319;
+color:white;
+text-align:center;
+padding:12px;
+}
+
+
+/* HELP BAR */
+
+.helpbar{
+background:#c56638;
+color:white;
+text-align:center;
+padding:10px;
+}
+
+.helpbar a{
+color:white;
+text-decoration:underline;
+}
